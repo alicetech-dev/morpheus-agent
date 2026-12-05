@@ -1,0 +1,134 @@
+{
+    "3": {
+        "inputs": {
+            "seed": 0,
+            "steps": 25,
+            "cfg": 5.5,
+            "sampler_name": "euler",
+            "scheduler": "normal",
+            "denoise": 1,
+            "model": [
+                "12",
+                0
+            ],
+            "positive": [
+                "6",
+                0
+            ],
+            "negative": [
+                "7",
+                0
+            ],
+            "latent_image": [
+                "5",
+                0
+            ]
+        },
+        "class_type": "KSampler"
+    },
+    "4": {
+        "inputs": {
+            "ckpt_name": "hosekiLustrousmixAnima_illustriousV1.safetensors"
+        },
+        "class_type": "CheckpointLoaderSimple"
+    },
+    "5": {
+        "inputs": {
+            "width": 1024,
+            "height": 1024,
+            "batch_size": 1
+        },
+        "class_type": "EmptyLatentImage"
+    },
+    "6": {
+        "inputs": {
+            "text": "",
+            "clip": [
+                "12",
+                1
+            ]
+        },
+        "class_type": "CLIPTextEncode"
+    },
+    "7": {
+        "inputs": {
+            "text": "worst quality, low quality, blurry, watermark, text, signature",
+            "clip": [
+                "12",
+                1
+            ]
+        },
+        "class_type": "CLIPTextEncode"
+    },
+    "8": {
+        "inputs": {
+            "samples": [
+                "3",
+                0
+            ],
+            "vae": [
+                "4",
+                2
+            ]
+        },
+        "class_type": "VAEDecode"
+    },
+    "9": {
+        "inputs": {
+            "filename_prefix": "morpheus_dream",
+            "images": [
+                "8",
+                0
+            ]
+        },
+        "class_type": "SaveImage"
+    },
+    "10": {
+        "inputs": {
+            "lora_name": "thepit_new_locon32_lr5asf_b1_5_b2_99-step00008000.safetensors",
+            "strength_model": 0.4,
+            "strength_clip": 0.4,
+            "model": [
+                "4",
+                0
+            ],
+            "clip": [
+                "4",
+                1
+            ]
+        },
+        "class_type": "LoraLoader"
+    },
+    "11": {
+        "inputs": {
+            "lora_name": "6 [CharacterILLUSTRIOUS-XL] Samus Aran Thick and Curvy Style-RuiDX 3D.safetensors",
+            "strength_model": 0.4,
+            "strength_clip": 0.4,
+            "model": [
+                "10",
+                0
+            ],
+            "clip": [
+                "10",
+                1
+            ]
+        },
+        "class_type": "LoraLoader"
+    },
+    "12": {
+        "inputs": {
+            "lora_name": "SamusK112.safetensors",
+            "strength_model": 0.4,
+            "strength_clip": 0.4,
+            "model": [
+                "11",
+                0
+            ],
+            "clip": [
+                "11",
+                1
+            ]
+        },
+        "class_type": "LoraLoader"
+    }
+}

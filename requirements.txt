@@ -1,0 +1,26 @@
+# Morpheus — dependencias reales (migrado a Claude + embeddings locales)
+# El requirements.txt anterior listaba módulos de la stdlib y no era instalable.
+
+# --- LLM ---
+anthropic
+
+# --- Memoria vectorial + embeddings locales ---
+qdrant-client
+sentence-transformers        # trae torch (descarga grande); ver notas de instalación
+
+# --- HTTP / consola / entorno ---
+httpx
+aioconsole
+python-dotenv
+requests
+
+# --- Herramientas (web, PDF, imágenes) ---
+beautifulsoup4
+PyMuPDF                      # módulo 'fitz'
+Pillow
+google-api-python-client
+exa-py
+crawl4ai                     # requiere: playwright install (una vez)
+
+# --- Bot de Discord (opcional) ---
+discord.py
