@@ -1,3 +1,5 @@
+<img src=".github/brand/header.svg" width="100%" alt="Morpheus: cybersecurity mentor agent · a Blackrose Corporation product" />
+
 # Morpheus: cybersecurity mentor agent
 
 **Morpheus** is a cybersecurity trainer agent with long-term memory, tools and a persona: a calm mentor who teaches "the Operator" through explanations, monologues and hands-on guidance. It runs as an interactive console and as a Discord bot.
@@ -31,4 +33,11 @@ python morpheus_discord_bot.py    # Discord
 `remote_start.sh` / `remote_discord_start.sh` start each one inside tmux on a server.
 
 ---
-Made by [alicetech-dev](https://github.com/alicetech-dev).
+<div align="center">
+
+<img src=".github/brand/logo.svg" width="380" alt="Blackrose Corporation" />
+
+**A Blackrose Corporation product** · founded and led by **Blackrose**, founder &amp; CEO · [github.com/alicetech-dev](https://github.com/alicetech-dev)<br>
+<sub>Un producto de Blackrose Corporation · fundada y dirigida por Blackrose, fundadora y CEO</sub>
+
+</div>
